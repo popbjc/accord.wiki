@@ -1,3 +1,6 @@
+- NOTE : This page is under construction.
+- Currently, the infomarion for accord is available from : http://www.osrg.net/accord
+
 ## Roadmap
 1. Implementing ZooKeeper Proxy
 2. RHEL 5 support
