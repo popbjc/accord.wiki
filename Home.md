@@ -3,6 +3,7 @@
 
 ## Roadmap
 1. Implementing ZooKeeper Proxy
+2. Adding servers without reboot.
 2. RHEL 5 support
 3. Pluggable Storage
 
