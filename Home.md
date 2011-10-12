@@ -5,3 +5,7 @@
 1. Implementing ZooKeeper Proxy
 2. RHEL 5 support
 3. Pluggable Storage
+
+## Project Members
+* OZAWA Tsuyoshi <ozawa.tsuyoshi@lab.ntt.co.jp>
+* MORITA Kazutaka <morita.kazutaka@lab.ntt.co.jp>
