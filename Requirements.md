@@ -1,4 +1,3 @@
-***
 
  * One or more x86-64 machines.
  * Linux kernel 2.6.27 or later
