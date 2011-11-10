@@ -24,7 +24,11 @@
  * BerkeleyDB (libdb) 4.8 or later
 
 * Test-time dependencies (For running make check)
- * libglib2.0-dev For debian package based systems:
+ * libglib2.0-dev
+
+## Getting Started
+
+For debian package based systems:
 
     $ sudo aptitude install corosync libcorosync-dev libdb4.8-dev
 
