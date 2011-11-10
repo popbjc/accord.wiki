@@ -6,9 +6,6 @@
  * The corosync and corosync lib package.
  * The BerkeleyDB lib package.
 
-***
-
-
 ## Compile-time dependencies
 
  * GNU Autotools
@@ -18,9 +15,6 @@
  * svn (when compiling from source repo)
  * nss devel packages (when compiling corosync from source)
  * groff packages (when compiling corosync from source)
-
-***
-
 
 ## accord dependencies
 
