@@ -35,10 +35,12 @@ see also: https://github.com/collie/sheepdog/wiki/Corosync-config
 Currently, Accord project uses under sheepdog ML.
 
 - Mailing list
+
 -- Subscribe: http://lists.wpkg.org/mailman/listinfo/sheepdog
 -- Archive: http://lists.wpkg.org/pipermail/sheepdog/
 
 - IRC
+
 -- #sheepdog on freenode
 
 
