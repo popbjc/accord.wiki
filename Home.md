@@ -32,7 +32,7 @@ see also: https://github.com/collie/sheepdog/wiki/Corosync-config
 
 ## Mailing list and IRC channel
 
-Currently, Accord project uses under sheepdog ML.
+Currently, Accord project uses sheepdog ML.
 
 - Subscribe: http://lists.wpkg.org/mailman/listinfo/sheepdog
 - Archive: http://lists.wpkg.org/pipermail/sheepdog/
