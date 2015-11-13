@@ -179,7 +179,7 @@ Source code of Accord is available from github.
 
 _Accord 源代码访问：https://github.com/collie/accord  _
 
-## Disclaimer _免责声明 _   
+## Disclaimer _免责声明_   
 
 This software is experimental and developing software. Therefore, this software is provided without support and without any obligation on the part of NTT Laboratories to assist in its use, correction, modification or enhancement. There is no guarantee that this software will be included in future software releases, and it probably will not be included. THIS SOFTWARE IS PROVIDED "AS IS" WITH NO WARRANTIES OF ANY KIND INCLUDING THE WARRANTIES OF DESIGN, MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE, OR ARISING FROM A COURSE OF DEALING, USAGE OR TRADE PRACTICE.  
 
