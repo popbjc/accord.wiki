@@ -177,7 +177,7 @@ _更多性能测试。_
 
 Source code of Accord is available from github.  
 
-_Accord 源代码访问：https://github.com/collie/accord  _
+_Accord 源代码访问：https://github.com/collie/accord_  
 
 ## Disclaimer _免责声明_   
 
